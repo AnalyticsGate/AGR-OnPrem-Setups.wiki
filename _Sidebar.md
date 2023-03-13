@@ -6,11 +6,11 @@
 
 ### Installation
 
-* [System requirements](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/System-requirements-for-AnalyticsGate-Cloud-Reporting)
-* [Install by using installer](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Install-AnalyticsGate-Cloud-Reporting-by-using-installer)
-* [Uninstall by using installer](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Uninstall-AnalyticsGate-Cloud-Reporting-by-using-installer)
-* [Manual installation](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Manual-installation-of-AnalyticsGate-Cloud-Reporting)
-* [Uninstalling manually](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Uninstalling-AnalyticsGate-Cloud-Reporting-manually)
+* [System requirements](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/System-requirements-for-AnalyticsGate-OnPrem-Reporting)
+* [Install by using installer](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Install-AnalyticsGate-OnPrem-Reporting-by-using-installer)
+* [Uninstall by using installer](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Uninstall-AnalyticsGate-OnPrem-Reporting-by-using-installer)
+* [Manual installation](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Manual-installation-of-AnalyticsGate-OnPrem-Reporting)
+* [Uninstalling manually](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Uninstalling-AnalyticsGate-OnPrem-Reporting-manually)
 
 ### JSON - Script API Objects
 
