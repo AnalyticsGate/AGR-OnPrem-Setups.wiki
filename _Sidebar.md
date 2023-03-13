@@ -1,0 +1,39 @@
+## Documentation
+
+### Downloads
+
+* [Releases](https://github.com/AnalyticsGate/AGR-Cloud-Setups/releases)
+
+### Installation
+
+* [System requirements](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/System-requirements-for-AnalyticsGate-Cloud-Reporting)
+* [Install by using installer](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Install-AnalyticsGate-Cloud-Reporting-by-using-installer)
+* [Uninstall by using installer](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Uninstall-AnalyticsGate-Cloud-Reporting-by-using-installer)
+* [Manual installation](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Manual-installation-of-AnalyticsGate-Cloud-Reporting)
+* [Uninstalling manually](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Uninstalling-AnalyticsGate-Cloud-Reporting-manually)
+
+### JSON - Script API Objects
+
+* [Overview](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Overview)
+* [Config](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Config)
+* [Task](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Task)
+* [Report](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Report)
+* [Connection](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Connection)
+* [Credential](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Credential)
+* [Thumbprint](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Thumbprint)
+* [Server](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Server)
+* [General](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-General)
+* [Template](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Template)
+* [Selection](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Selection)
+* [Distribute](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Distribute)
+* [File](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-File)
+* [Ftp](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Ftp)
+* [Messenger](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Messenger)
+* [Mail](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-Mail)
+* [MailServer](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Script-API-MailServer)
+
+### FAQ
+
+* [Windows Install Errors](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Windows-Install-Errors)
+* [External Fonts](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Use-external-fonts)
+* [Notes when using virus scanner](https://github.com/AnalyticsGate/AGR-Cloud-Setups/wiki/Notes-when-using-virus-scanner)
