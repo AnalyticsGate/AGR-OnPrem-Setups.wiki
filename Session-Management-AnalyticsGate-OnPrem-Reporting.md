@@ -1,0 +1,1 @@
+![SessionSchema](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/SessionSchema.png) &nbsp; or &nbsp;
