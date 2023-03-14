@@ -1,0 +1,1 @@
+![Communication](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/AGPRSchema.png)
