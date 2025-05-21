@@ -1,4 +1,28 @@
-For some customers it can happen that the analytics connection of Qlik AG does not find reporting.
-This is often due to the fact that Windows prefers IPv6 instead of IPv4 since server version 2016 or higher.
-If you enter the command ping localhost in a CMD, you can see whether your system speaks IPv6 or IPv4.
-If you get ::1 back, you can solve the problem under QMC > Analytics connection from localhost to 127.0.0.1.
+For some customers, the Qlik Sense analytical connection may not be able to connect to AG Reporting.<br>
+There are often several reasons for this.
+
+1. IPv6 and IPv4 are only partially configured.<br>
+From Windows 10 and Windows Server 2016 or higher, IPv6 is preferred by the operating system instead of IPv4.<br>
+Unless something else has been explicitly configured here.
+
+2. The DNS server does not return the correct answer or no answer.<br>
+Use the following commands to check whether everything is set correctly.
+
+Check whether AG Reporting is listening to Qlik.
+
+`netstat -ano | findstr "40263"`
+
+correct result:<br>
+  TCP    127.0.0.1:40263        0.0.0.0:0              ABHÖREN         18736<br>
+  TCP    127.0.0.1:40263        127.0.0.1:55912        HERGESTELLT     18736<br>
+  TCP    127.0.0.1:55912        127.0.0.1:40263        HERGESTELLT     18736<br>
+  TCP    [::1]:40263            [::]:0                 ABHÖREN         18736
+
+Check whether "localhost" is resolved correctly.
+
+`nslookup localhost`
+
+**correct result:**<br>
+Name:    localhost <br>
+Addresses:  ::1 <br>
+          127.0.0.1
