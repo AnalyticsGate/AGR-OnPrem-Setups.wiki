@@ -39,4 +39,4 @@
 * [Windows Install Errors](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Windows-Install-Errors)
 * [External Fonts](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Use-external-fonts)
 * [Notes when using virus scanner](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Notes-when-using-virus-scanner)
-* [Analytic connection was not called](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Notes-when-using-virus-scanner)
+* [Analytic connection was not called](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Qlik-does-not-call-the-analytics-connection)
