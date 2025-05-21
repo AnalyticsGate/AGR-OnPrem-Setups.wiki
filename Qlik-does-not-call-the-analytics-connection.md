@@ -12,7 +12,7 @@ Check whether AG Reporting is listening to Qlik.
 
 `netstat -ano | findstr "40263"`
 
-correct result:<br>
+_correct result:_<br>
   TCP    127.0.0.1:40263        0.0.0.0:0              ABHÖREN         18736<br>
   TCP    127.0.0.1:40263        127.0.0.1:55912        HERGESTELLT     18736<br>
   TCP    127.0.0.1:55912        127.0.0.1:40263        HERGESTELLT     18736<br>
@@ -22,7 +22,7 @@ Check whether "localhost" is resolved correctly.
 
 `nslookup localhost`
 
-**correct result:**<br>
+_correct result:_<br>
 Name:    localhost <br>
 Addresses:  ::1 <br>
           127.0.0.1
