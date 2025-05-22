@@ -29,3 +29,6 @@ Addresses:  ::1 <br>
 
 If nothing helps, enter 127.0.0.1 directly under Hosts.
 
+<p align=center>
+  <img src="https://github.com/AnalyticsGate/AGR-Onprem-Setups/blob/main/images/AnalyticConnection.png" alt="Analytic Connection">
+</p>
