@@ -13,7 +13,7 @@
 * [Uninstalling manually](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Uninstalling-AnalyticsGate-OnPrem-Reporting-manually)
 * [Session Management](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Session-Management-AnalyticsGate-OnPrem-Reporting)
 * [Communication](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Communication-AnalyticsGate-OnPrem-Reporting)
-* [Communication](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Make-AG-Services-accessible-from-outside-via-the-network)
+* [Netzwerk](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Make-AG-Services-accessible-from-outside-via-the-network)
 
 ### JSON - Script API Objects
 
