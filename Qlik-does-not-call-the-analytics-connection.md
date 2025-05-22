@@ -26,3 +26,6 @@ _correct result:_<br>
 Name:    localhost <br>
 Addresses:  ::1 <br>
           127.0.0.1
+
+If nothing helps, enter 127.0.0.1 directly under Hosts.
+
