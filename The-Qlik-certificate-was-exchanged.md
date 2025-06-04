@@ -1,0 +1,17 @@
+What needs to be considered here?
+
+If the fingerprint in “config.hjson” has been adjusted, the new fingerprint must be replaced here.
+
+To do this, proceed as follows:
+1. change to the directory “C:\Program Files\AGOnPremReporting\OnPremConnector”
+2. open the file “config.hjson” in a text editor
+3. scroll to the section “connection:” (near line 50)
+4. if the option “sslValidThumbprints” is active, the comment characters (#) are not present as in the following picture, continue with point 5.
+5. click on Start in Windows and type in “Manage computer certificates”.
+6. in the window that opens, select “My certificates” -> “Certificates” on the left.
+7. then double-click on your Qlik certificate (usually it is your own computer/server name).
+8. in the window that now opens, click on the “Details” tab and then scroll all the way down to the “Fingerprint” property
+9. copy the value from the text field.
+10. insert the key in the “connection” -> “sslValidThumbprints” -> “thumbprint” area as the value.
+11. save the file
+12. restart the “AnalyticsGate OnPrem Connector” service in the Services window.
