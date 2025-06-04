@@ -6,7 +6,10 @@ To do this, proceed as follows:
 1. change to the directory “C:\Program Files\AGOnPremReporting\OnPremConnector”
 2. open the file “config.hjson” in a text editor
 3. scroll to the section “connection:” (near line 50)
-4. if the option “sslValidThumbprints” is active, the comment characters (#) are not present as in the following picture, continue with point 5.
+4. if the option “sslValidThumbprints” is active, the comment characters (#) are **not** present as in the following picture, continue with point 5.
+
+![ConfigConn](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/ConfigConn.png)
+
 5. click on Start in Windows and type in “Manage computer certificates”.
 6. in the window that opens, select “My certificates” -> “Certificates” on the left.
 7. then double-click on your Qlik certificate (usually it is your own computer/server name).
