@@ -41,5 +41,5 @@
 * [External Fonts](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Use-external-fonts)
 * [Notes when using virus scanner](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Notes-when-using-virus-scanner)
 * [Analytic connection was not called](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/Qlik-does-not-call-the-analytics-connection)
-* [The Qlik certificate was exchanged](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/The-Qlik-certificate-was-exchanged)
+* [The Qlik certificate was exchanged](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/The-Qlik-certificate-has-been-exchanged)
 * [How to troubleshoot web socket issue for Qlik Sense](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/wiki/How-to-troubleshoot-web-socket-issue-for-Qlik-Sense)
