@@ -9,7 +9,7 @@ To do this, proceed as follows:
 ![ConfigFile](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/ConfigFile.png)
 
 3. scroll to the section “connection:” (near line 50)
-4. if the option “sslValidThumbprints” is active, i.e. the comment characters (#) are **not** present unlike in the following picture, then continue with step 5
+4. make sure that the option “sslValidThumbprints” is active, i.e. remove the comment characters (#) that are present in the following picture
 
 ![ConfigConn](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/ConfigConn.png)
 
