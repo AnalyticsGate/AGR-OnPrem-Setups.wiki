@@ -38,13 +38,13 @@ Link: https://dotnet.microsoft.com/en-us/download/dotnet/6.0
 
 If your Qlik service user is not in the administrators group, we cannot determine whether the user or password is correct, as this query is then denied by Windows.
 
-You can check this by running “gpedit.msc” under Run and then under “Computer configuration > Windows settings > Security settings > Local policies > Assign user rights” on the right-hand side, look at the entry “Allow local logon”. If only the Administrators entry is available here, our check will not work.
+You can check this by running “gpedit.msc” under "Run" and then under<br>“Computer configuration > Windows settings > Security settings > Local policies > Assign user rights” on the right-hand side, look at the entry “Allow local logon”.<br>If only the Administrators entry is available here, our check will not work.
 
 <p align=center>
   <img src="https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/LogonUser.png" alt="LogonUser in gpedit">
 </p>
 
-In this case, press “Yes” to continue with the installation. After completing the installation, check whether the “AnalyticsGate OnPrem Connector” service has been started correctly.
+In this case, press “Yes” to continue with the installation.<br>After completing the installation, check whether the “AnalyticsGate OnPrem Connector” service has been started correctly.
 
 <p align=center>
   <img src="https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/ServiceRunning.png" alt="Services">
