@@ -45,3 +45,7 @@ You can check this by running “gpedit.msc” under Run and then under “Compu
 </p>
 
 In this case, press “Yes” to continue with the installation. After completing the installation, check whether the “AnalyticsGate OnPrem Connector” service has been started correctly.
+
+<p align=center>
+  <img src="https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/ServiceRunning.png" alt="Services">
+</p>
