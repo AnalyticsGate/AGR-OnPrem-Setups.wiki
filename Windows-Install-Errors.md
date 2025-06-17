@@ -1,4 +1,4 @@
-### I get the following error message during installation. How can I fix this?
+## I get the following error message during installation. How can I fix this?
 
 <p align=center>
   <img src="https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/NETRuntimeError.png" alt="AnalyticsGate Reporting">
@@ -13,7 +13,7 @@ Link: https://docs.microsoft.com/de-de/dotnet/core/install/windows?tabs=net60#ad
 
 ---
 
-### I get the following error message when I start the service in a console to debug it. How can I fix this?
+## I get the following error message when I start the service in a console to debug it. How can I fix this?
 
 <p align=center>
   <img src="https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/DifferentVersions.png" alt="AnalyticsGate Reporting">
@@ -34,7 +34,7 @@ Link: https://dotnet.microsoft.com/en-us/download/dotnet/6.0
 
 ---
 
-My username and password are correct why do I get an error message?
+## My username and password are correct why do I get an error message?
 
 If your Qlik service user is not in the administrators group, we cannot determine whether the user or password is correct, as this query is then denied by Windows.
 
