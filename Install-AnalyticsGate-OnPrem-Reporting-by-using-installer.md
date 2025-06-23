@@ -9,7 +9,7 @@ Setup_AgOnPrem
 
 ![License Agreement](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/Setup_AgOnPrem_LicenseAgreement.png)
 
-![Release Notes](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/Setup_AgOnPrem_ReleaseNotes.png)
+![Release Notes](https://github.com/user-attachments/assets/7558ead3-f99e-4999-a280-f49375f19385)
 
 ![Service User Information](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/Setup_AgOnPrem_AdditionalInstallationInformation_ServiceUserInformation.png)
 
