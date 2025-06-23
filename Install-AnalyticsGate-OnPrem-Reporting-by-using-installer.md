@@ -4,9 +4,10 @@
 3. Now follow the instructions of the installer:
 
 ![Welcome](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/Setup_AgOnPrem_Welcome.png)
-Please click "Next".
+&nbsp;Please click "Next".
 
 ![License Agreement](https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/Setup_AgOnPrem_LicenseAgreement.png)
+
 Please choose "I accept the agreement".
 
 ![Release Notes](https://github.com/user-attachments/assets/7558ead3-f99e-4999-a280-f49375f19385)
