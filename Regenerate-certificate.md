@@ -12,6 +12,8 @@ If you use these options.
 7. Replace the entire content in the “JWT Certificate” section with the text from the text editor.
 8. Save your changes by clicking the “Apply” button.
 
-
+<p align=center>
+  <img src="https://github.com/AnalyticsGate/AGR-OnPrem-Setups/blob/main/images/Jwt.png" alt="JWT Certificate">
+</p>
 
 The certificate issue should now be resolved.
