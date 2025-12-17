@@ -79,7 +79,7 @@ With this parameter a delayed sending of emails can be achieved. The specificati
 **Description**
 
 Defines the encryption method used when connecting to the mail server.  
-`startTls` means the connection begins unencrypted and then upgrades to a secure TLS channel.
+`startTls` means the connection begins unencrypted and then upgrades to a secure TLS channel.<br>
 Modes: NONE | SSlOnConnect | StartTls -> default | StartTlsWhenAvailable
 
 **Required:** Yes
@@ -105,7 +105,7 @@ Specifies the authentication type for the service.
 
 **Description**
 
-Defines the OAuth scopes (permissions) requested when authenticating.<br>
+Defines the OAuth scopes (permissions) requested when authenticating.
 In this case, the `.default` scope grants access to the Outlook service.
 
 **Required:** Yes
