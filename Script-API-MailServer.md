@@ -52,6 +52,7 @@ The username to authenticate with the mail server.
 **Description**
 
 The password to authenticate with the mail server.
+Mode: NONE -> default | AES256
 
 **Example**
 
