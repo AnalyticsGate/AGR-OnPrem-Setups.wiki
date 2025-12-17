@@ -51,7 +51,7 @@ The username to authenticate with the mail server.
 
 **Description**
 
-The password to authenticate with the mail server.
+The password to authenticate with the mail server.<br>
 Mode: NONE -> default | AES256
 
 **Example**
@@ -105,7 +105,7 @@ Specifies the authentication type for the service.
 
 **Description**
 
-Defines the OAuth scopes (permissions) requested when authenticating.  
+Defines the OAuth scopes (permissions) requested when authenticating.<br>
 In this case, the `.default` scope grants access to the Outlook service.
 
 **Required:** Yes
